@@ -2,7 +2,9 @@ import requests
 from threading import Thread
 import csv
 import json
-
+import sqlite3
+conn = sqlite3.connect('mydb.db')
+cursor = conn.cursor()
 # =======================
 # CONFIGURATION
 # =======================
